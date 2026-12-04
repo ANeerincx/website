@@ -56,6 +56,22 @@ published: true
 <div class="project-grid">
 
 <div class="project-card">
+  <div class="project-title">SAFE (Social Agents for Emotional-health)</div>
+  <div class="project-date">2026 – 2029</div>
+  <div class="project-description">
+    Research project investigating how social robots can support children in healthcare situations involving anxiety, stress and tension. SAFE explores embodiment, communication style, personalisation and reciprocal interaction between children, robots and healthcare professionals to strengthen emotional support and human-centred care.
+  </div>
+</div>
+
+<div class="project-card">
+  <div class="project-title">SoftCare</div>
+  <div class="project-date">2026 – 2030</div>
+  <div class="project-description">
+    ZonMw dementia HBO Fellowship project developing a social robot to support social connectedness and meaningful interactions for people with early-stage dementia living at home. SoftCare combines social interaction, personalised support, haptic touch and AI-driven communication to strengthen connections between people with dementia, caregivers and their social networks.
+  </div>
+</div>
+
+<div class="project-card">
   <div class="project-title">PANORAIMA</div>
   <div class="project-date">2025 – ongoing</div>
   <div class="project-description">
