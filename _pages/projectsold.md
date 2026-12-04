@@ -4,6 +4,15 @@ layout: default
 permalink: /projects/
 published: true
 ---
+
+### SoftCare, 2026 - ongoing
+
+SoftCare is a ZonMw Dementia HBO Fellowship project exploring how a social robot can support people with early-stage dementia who live at home. The project combines social interaction, personalised support, haptic touch, and AI-driven communication to strengthen meaningful interactions and social connectedness. In collaboration with people with dementia, caregivers, healthcare professionals, and knowledge partners, SoftCare develops and evaluates an innovative social robot for home use. The project aims to create evidence-based design principles and practical guidelines that contribute to wellbeing, independent living, and reduced caregiver burden.
+
+### SAFE, 2026 - ongoing
+
+SAFE (Social Agents for Facilitating Emotional-health) is a SIA hbo postdoc project that investigates how social robots can support children in healthcare situations involving anxiety, stress, and tension. The project focuses on designing social interactions, embodiment, communication styles, personas, personalisation, and reciprocal communication between children, robots, and healthcare professionals. Through co-creation and long-term field studies, SAFE develops design principles for responsible and human-centred social robots that strengthen emotional support and collaboration in healthcare settings without replacing human care. The project contributes to scientific knowledge, educational innovation, and the development of validated robot prototypes for child healthcare.
+
 ### PANORAIMA, 2025 - ongoing
 
 PANORAIMA (Pan-European Network for Responsible Artificial Intelligence Multisector Masters) is an ambitious EU-funded initiative under the DIGITAL-SKILLS-5 call. Officially launched on January 29-30 at HU University of Applied Sciences Utrecht, PANORAIMA builds on the foundation set by the Human-Centred AI Master’s (HCAIM) project, expanding AI education beyond ICT students to professionals in diverse sectors.
